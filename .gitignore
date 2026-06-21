@@ -21,3 +21,20 @@ rad.json
 *.flf
 #Test results file
 TestResults.xml
+
+### Rust / Soroban ###
+/target
+**/*.rs.bk
+*.wasm
+test_snapshots/
+
+### Python backend (api/) ###
+.venv/
+__pycache__/
+*.pyc
+api/.env
+api/ronda.db
+
+### Node / Next.js (web/) ###
+node_modules/
+.next/

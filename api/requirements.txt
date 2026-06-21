@@ -1,0 +1,5 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+stellar-sdk>=12.0.0
+sqlmodel>=0.0.22
+python-dotenv>=1.0
